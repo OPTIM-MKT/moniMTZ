@@ -39,6 +39,7 @@ export interface EstrenoProduccion {
   descripcion: string;
   fechaEstreno: string;
   modalidadEstreno: string;
+  serieUrl?: string;
   galeriaCarpeta?: string;
   galeriaLeyendas?: string[];
   creditos: EstrenoCredito[];
@@ -93,15 +94,16 @@ export const datosHome: DatosHome = {
   },
   estreno: {
     id: "fragil",
-    eyebrow: "Próximo estreno · Microserie",
+    eyebrow: "Ya disponible · Microserie",
     formato: "Microserie",
     titulo: "Frágil",
     tagline: "Engañar nunca fue tan difícil",
     origen: "Basada en el cuento «Siempre tuya» del libro «El arte de mentirnos»",
     descripcion:
       "Una microserie que explora una de las vulnerabilidades más inquietantes de nuestro tiempo: vivir bajo la sensación de estar siendo observados constantemente. Una historia donde la intimidad se vuelve frágil y la confianza puede convertirse en nuestra mayor debilidad.",
-    fechaEstreno: "26 de diciembre",
-    modalidadEstreno: "Se sube completa el día del estreno",
+    fechaEstreno: "Ya disponible",
+    modalidadEstreno: "Ya disponible los 6 episodios",
+    serieUrl: "https://youtube.com/playlist?list=PLD3GhHOL9S7I&si=x137p57AQ7w4coUu",
     galeriaCarpeta: "images/fragil",
     galeriaLeyendas: [
       "Frágil · Póster I",

@@ -202,7 +202,7 @@ const trailers = premiere.avances ?? [];
                 <div class="flex flex-col justify-between gap-6 rounded-3xl border border-line bg-bgColor p-6 sm:flex-row sm:items-center md:p-8">
                   <div>
                     <p class="text-[0.65rem] font-medium tracking-[0.28em] text-primary uppercase">
-                      Fecha de lanzamiento
+                      {premiere.serieUrl ? "Disponible ahora" : "Fecha de lanzamiento"}
                     </p>
                     <p class="mt-2 font-serif text-3xl leading-none text-ink md:text-4xl">
                       {premiere.fechaEstreno}
@@ -213,8 +213,22 @@ const trailers = premiere.avances ?? [];
                   </div>
 
                   <div class="flex flex-wrap gap-3">
+                    {premiere.serieUrl && (
+                      <Button
+                        href={premiere.serieUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        size="md"
+                      >
+                        Ver la serie
+                      </Button>
+                    )}
                     {trailers.length > 0 && (
-                      <Button href={`#${premiere.id}-avances`} size="md">
+                      <Button
+                        href={`#${premiere.id}-avances`}
+                        variant={premiere.serieUrl ? "outline" : "primary"}
+                        size="md"
+                      >
                         Ver avances
                       </Button>
                     )}
@@ -315,7 +329,7 @@ const trailers = premiere.avances ?? [];
                 </h3>
               </div>
               <p class="max-w-md text-sm leading-relaxed text-muted">
-                Asómate al universo de «{premiere.titulo}» antes de su estreno completo el {premiere.fechaEstreno}.
+                Asómate al universo de «{premiere.titulo}» y disfruta la microserie completa en YouTube.
               </p>
             </ScrollReveal>
 
